@@ -1,4 +1,4 @@
-﻿# Clipboard History
+# Clipboard History
 
 ![preview](images/preview.svg)
 
