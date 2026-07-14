@@ -1,4 +1,6 @@
-# Clipboard History
+﻿# Clipboard History
+
+![preview](images/preview.svg)
 
 Desktop clipboard manager built with Tauri v2 — monitor clipboard changes, search history, and restore previous entries.
 
@@ -14,15 +16,19 @@ Desktop clipboard manager built with Tauri v2 — monitor clipboard changes, sea
 
 Requires Rust and Node.js.
 
-```bash
+`ash
 npm install
 npm run tauri dev    # dev mode
 npm run tauri build  # production build
-```
+`
 
 ## Stack
 
 - **Desktop shell:** Tauri v2 (Rust)
 - **Frontend:** React, TypeScript, Vite
-- **Clipboard:** `tauri-plugin-clipboard-manager`
+- **Clipboard:** tauri-plugin-clipboard-manager
 - **Storage:** Local JSON file in app data directory
+
+## License
+
+MIT © [Alex Black](https://github.com/AlexBlack-Dev)
